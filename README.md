@@ -1,16 +1,16 @@
 ![Banner](banner.png)
 # Hi, I'm Odey Divine 👋
 
-I'm a Data Analyst turned **AI & Data Engineer**, passionate about building intelligent systems that turn raw data into real impact.
+I'm a **Data and Machine Learning Engineer**, passionate about building intelligent systems that turn raw data into real impact.
 
-Currently interning as a **Machine Learning Engineer** and sharpening my skills in **Data Engineering**, **Data Science**, and **Generative AI**.
+Currently interning as a **Machine Learning Engineer** and sharpening my skills in **Data Engineering**, **Data Science**, and **Software Engineering**.
 
 ---
 
 ## 🔭 What I'm Working On
 
-- **Machine Learning, Data Science & GenAI** — Building models and AI-powered solutions, Exploring ML, LLMs, and real-world applications @DataraFlow
-- **Data Engineering** — Learning pipelines, ETL, and cloud infrastructure @CIL Academy
+- **Machine Learning & Data Science** — Building models and exploring real-world ML applications @DataraFlow
+- **Data Engineering** — Building pipelines, ETL processes, and scalable software infrastructure @CIL Academy
 
 ---
 
